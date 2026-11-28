@@ -18,7 +18,7 @@
 [![Upwork Top Rated Plus](https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14a800?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~016dd1767321100e21)
 [![Panth Infotech Agency](https://img.shields.io/badge/Agency-Panth%20Infotech-14a800?logo=upwork&logoColor=white)](https://www.upwork.com/agencies/1881421506131960778/)
 [![Website](https://img.shields.io/badge/Website-kishansavaliya.com-0D9488)](https://kishansavaliya.com)
-[![Get a Quote](https://img.shields.io/badge/Get%20a%20Quote-Free%20Estimate-DC2626)](https://kishansavaliya.com/get-quote)
+[![Get a Quote](https://img.shields.io/badge/Get%20a%20Quote-Free%20Estimate-DC2626)](https://kishansavaliya.com/hire-me)
 
 > A **production-ready, open-source headless storefront** for Magento 2 — Luma parity, Hyva-beating speed, built on Astro 5 + React 19 + Tailwind v4. One command boots the full stack in Docker. TTFB under **150 ms**. Zero client JS by default. Strict CSP. 2026 Google SEO covered out of the box. Ships with React/Astro adapters for **38 Panth Magento extensions** so banners, testimonials, FAQs, product tabs, smart badges, mega-menus, and dozens more drop into the storefront via a single `<PanthSlot>` tag.
 
@@ -29,7 +29,7 @@ Stop fighting Luma. Stop building PWA Studio. **mage2react** is a drop-in replac
 ## 🚀 Need Custom Magento / Headless Development?
 
 <p align="center">
-  <a href="https://kishansavaliya.com/get-quote">
+  <a href="https://kishansavaliya.com/hire-me">
     <img src="https://img.shields.io/badge/Get%20a%20Free%20Quote%20%E2%86%92-Reply%20within%2024%20hours-DC2626?style=for-the-badge" alt="Get a Free Quote" />
   </a>
 </p>
@@ -641,7 +641,7 @@ Any method that exposes a Magento GraphQL `code` — `checkmo`, `banktransfer`, 
 ### Need Custom Magento / Headless Development?
 
 <p align="center">
-  <a href="https://kishansavaliya.com/get-quote">
+  <a href="https://kishansavaliya.com/hire-me">
     <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Get%20a%20Free%20Quote-kishansavaliya.com%2Fget--quote-DC2626?style=for-the-badge" alt="Get a Free Quote" />
   </a>
 </p>
@@ -663,7 +663,7 @@ Built and maintained by **Kishan Savaliya** — [kishansavaliya.com](https://kis
 ### Quick Links
 
 - 🌐 [kishansavaliya.com](https://kishansavaliya.com)
-- 💬 [Get a Quote](https://kishansavaliya.com/get-quote)
+- 💬 [Get a Quote](https://kishansavaliya.com/hire-me)
 - 👨‍💻 [Upwork Profile](https://www.upwork.com/freelancers/~016dd1767321100e21)
 - 🏢 [Panth Infotech Agency](https://www.upwork.com/agencies/1881421506131960778/)
 - 📦 [All Packages on Packagist](https://packagist.org/packages/mage2kishan/)
